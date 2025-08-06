@@ -1,0 +1,306 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+a{
+    text-decoration: none;
+    display: inline-block;
+}
+ul,ol{
+    list-style: none;
+}
+.container{
+    width: 1170px;
+    margin: 0 auto;
+}
+
+/* Navbar css start */
+#navbar{
+    /* background: #000; */
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100%;
+    z-index: 999;
+}
+.logo{
+    width: 20%;
+    padding-top: 38px;
+}
+.menu{
+    width: 80%;
+}
+.navbar-wrapper{
+    display: flex;
+}
+.menu ul{
+    display: flex;
+    justify-content: flex-end;
+}
+.menu ul li{
+    padding-top: 57px;
+    padding-bottom: 57px;
+}
+
+.menu ul li a{
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    padding-left: 15px;
+    padding-right: 15px;
+    color: #fff;
+    transition: all linear 0.5s;
+}
+.menu ul li a:hover{
+    color: #c7b299;
+}
+
+.menu ul li:last-child a{
+    padding-right: 0;
+}
+
+
+/* Navbar css end */
+
+/* Banner css start */
+
+#banner{
+    background: url("../images/banner.jpg") ;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    padding-top: 381px;
+    padding-bottom: 382px;
+    position: relative;
+    z-index: 1;
+}
+#banner::after{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    z-index: -1;
+}
+/* Banner css end */
+.banner-text{
+    text-align: center;
+}
+.banner-text h2{
+    font-family: 'Raleway', sans-serif;
+    font-size: 36px;
+    font-weight: 500;
+    color: #fff;
+}
+.banner-text h1{
+    font-family: 'Raleway', sans-serif;
+    font-size: 52px;
+    font-weight: 800;
+    color: #fff;
+    padding-top: 16px;
+}
+.banner-text p {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    font-weight: 300;
+    width: 568px;
+    margin: 0 auto;
+    color: #fff;
+    padding-top: 18px;
+    padding-bottom: 52px;
+    line-height: 24px;
+}
+.banner-btn .button a{
+  padding: 21px 39px 18px 39px;
+  background: #998675;
+  color: #fff;
+  font-family: 'Raleway', sans-serif;
+  font-size: 14px;
+  font-weight: 800;
+  text-transform: uppercase;
+  border-radius: 3px;
+  box-shadow: 0px 4px 0px 0px #736357;
+}
+
+/* Service css start */
+#service{
+    padding-top: 89px;
+    padding-bottom: 81px;
+}
+.service-wrapper{
+    display: flex;
+    justify-content: space-between;
+}
+.service-item{
+    width: 270px;
+    text-align: center;
+    position: relative;
+}
+
+.service-item:after {
+    content: '';
+    position: absolute;
+    bottom: -33px;
+    left: 50%;
+    width: 70px;
+    height: 2px;
+    background: #c7b299;
+    transform: translateX(-50%);
+}
+.service-icon i{
+    font-size: 50px;
+}
+.service-item h4{
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+.service-item:hover .service-icon i{
+    color: red;
+}
+.service-item:hover .service-content h4{
+    color: red;
+}
+.service-item:hover:after{
+    background: red;
+}
+/* Service css end */
+/* idea css start */
+#idea{
+    padding-top: 84px;
+    background: #fbfaf8;
+    /* padding-bottom: 30px; */
+}
+.idea-header{
+    text-align: center;
+}
+.idea-header p{
+    width: 760px;
+    margin: 0 auto;
+}
+.slider-img img{
+    display: block;
+    width: 100%;
+}
+.idea-wrapper{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 46px;
+    padding-bottom: 48px;
+
+}
+.idea-footer{
+    background: linear-gradient(to left, #261e1b,#4c3226 )
+}
+.idea-btn .button a{
+    padding: 21px 39px 18px 39px;
+    background: #998675;
+    color: #fff;
+    font-family: 'Raleway', sans-serif;
+    font-size: 14px;
+    font-weight: 800;
+    text-transform: uppercase;
+    border-radius: 3px;
+    box-shadow: 0px 4px 0px 0px #736357;
+}
+/* idea css end */
+/* Navbar css start */
+#project{
+    padding-top: 82px;
+}
+.idea-header{
+    padding-bottom: 40px;
+}
+.project-btn{
+    text-align: center;
+}
+.project-btn button{
+    padding: 10px 19px 7px 19px;
+    margin-right: 10px;
+    background: transparent;
+    border:2px solid #ebebeb;
+    border-radius: 4px;
+}
+.project-btn button:hover{
+    background: #998675;
+    border-color: #998675;
+    color: #ffff;
+}
+.gallery-items {
+    padding-top: 40px;
+}
+.gal-text{
+    background: #fbfaf8;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    padding-left: 30px;
+    position: relative;
+}
+.gallery-wrapper{
+    display: flex;
+    justify-content: space-between;
+}
+.gallery-items{
+    width: 370px;
+}
+.gal-img img{
+    display: block;
+}
+.gal-text::after {
+    content: '';
+    position: absolute;
+    top: -59px;
+    left: 30px;
+    width: 0;
+    border-top: 30px solid transparent;
+    border-left: 30px solid transparent;
+    border-bottom: 30px solid #fbfaf8;
+    border-right: 30px solid transparent;
+}
+.gal-img{
+    position: relative;
+    overflow: hidden;
+}
+
+.gal-overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    text-align: center;
+    opacity: 0;
+    
+}
+.gal-icon{
+    position: absolute;
+    top: 50%;
+    left:50%;
+    transform: translate(-50%, -50%);
+}
+.gal-icon a{
+    color: #fff;
+    margin-right: 29px;
+}
+.gal-icon a:hover{
+
+    color: red;
+}
+.gallery-items:hover .gal-overlay{
+    opacity: 1;
+}
+.gallery-items:hover .gal-text{
+    background: #362f2d;
+}
+.gallery-items:hover .gal-text::after{
+    border-bottom: 30px solid #362f2d;
+}
+.gallery-items:hover .gal-img img{
+    transform: scale(1.2);
+}
+/* Navbar css end */
+/* Navbar css start */
+/* Navbar css end */
